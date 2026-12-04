@@ -58,7 +58,7 @@ export const expertise = [
   },
   {
     category: 'Platform & delivery',
-    items: ['Cloudflare', 'Github', 'cPanel', 'Docker', 'CI/CD', 'Github Actions', 'Sentry', 'Dokploy', 'Netlify', 'Vercel', 'Render'],
+    items: ['Cloudflare', 'Github', 'cPanel', 'Docker', 'CI/CD', 'Github Actions', 'AWS SES', 'Postmark' , 'Sentry', 'Dokploy', 'Netlify', 'Vercel', 'Render'],
   },
 ]
 
