@@ -64,7 +64,7 @@ export const expertise = [
 
 export const experience = [
   {
-    role: 'Backend Developer (Remote)',
+    role: 'Software Engineer (Remote)',
     company: 'DevsStream Ltd.',
     /** Company website — shown as a link next to the role. Omit or set null for plain text. */
     companyUrl: 'https://www.linkedin.com/company/devsstream/',
