@@ -89,6 +89,20 @@ export const experience = [
         detail:
           'Built offer, voucher, reviews and payment flows with strong server-side validation and contributed to broader SaaS functionality.',
       },
+      {
+        projectLink: {
+          label: 'PS Inventory',
+        },
+        detail:
+          'Built backend for an inventory management system with RBAC, bulk import and export, and stock tracking so operators can manage products and quantities at scale.',
+      },
+      {
+        projectLink: {
+          label: 'SaaS Restaurant',
+        },
+        detail:
+          'Delivered backend for a multi-tenant restaurant SaaS covering RBAC, subscriptions, Google login, payments, offers, vouchers, loyalty points, VAT, multi-store, and server-side calculation with validation.',
+      },
     ],
   },
   {

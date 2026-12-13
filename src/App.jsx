@@ -150,25 +150,40 @@ function DownloadIcon({ className = 'h-4 w-4' }) {
 }
 
 /**
- * Experience bullet: plain string, or { projectLink: { label, href }, detail } for a linked product name.
+ * Experience bullet:
+ * - plain string
+ * - { projectLink: { label, href? }, detail? }
+ *   href present → linked product name; omitted → plain product name (not clickable)
  */
 function ExperienceHighlight({ point }) {
   if (typeof point === 'string') {
     return <>{point}</>
   }
 
+  const { label, href } = point.projectLink
+  const detail = point.detail?.trim()
+  const projectNameClass = 'font-medium text-teal-400'
+
   return (
     <>
-      <a
-        href={point.projectLink.href}
-        target="_blank"
-        rel="noreferrer noopener"
-        className="font-medium text-teal-400 underline decoration-teal-500/30 underline-offset-2 transition hover:text-teal-300 hover:decoration-teal-400/50"
-      >
-        {point.projectLink.label}
-      </a>
-      <span className="text-slate-500"> — </span>
-      {point.detail}
+      {href ? (
+        <a
+          href={href}
+          target="_blank"
+          rel="noreferrer noopener"
+          className={`${projectNameClass} underline decoration-teal-500/30 underline-offset-2 transition hover:text-teal-300 hover:decoration-teal-400/50`}
+        >
+          {label}
+        </a>
+      ) : (
+        <span className={projectNameClass}>{label}</span>
+      )}
+      {detail ? (
+        <>
+          <span className="text-slate-500"> — </span>
+          {detail}
+        </>
+      ) : null}
     </>
   )
 }
